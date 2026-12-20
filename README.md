@@ -2,7 +2,7 @@
 
 A collection of the professional courses and certifications I've completed in **cloud computing, databases, APIs, programming and UI/UX design**.
 
-👩‍💻 **Rashmi Rathnayaka** · Computer Science / AI undergraduate · Front-end development intern
+👩‍💻 **Rashmi Rathnayaka** · Computer Science / AI undergraduate · Full-Stack development intern
 🔗 [GitHub](https://github.com/RashmiRathnayaka)
 
 ---
